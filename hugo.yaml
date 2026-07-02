@@ -154,7 +154,7 @@ params:
           url: https://github.com/sunchengyu1111
       customIcons:
         - icon: /icons/google-scholar.svg
-          url: "https://sunchengyu1111.github.io"
+          url: "https://scholar.google.com/citations?user=P8ni-FYAAAAJ"
         - icon: /icons/dblp.svg
           url: "https://sunchengyu1111.github.io"
 
