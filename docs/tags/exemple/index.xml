@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Exemple on Chengyu Sun</title><link>https://sunchengyu1111.github.io/tags/exemple/</link><description>Recent content in Exemple on Chengyu Sun</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Fri, 09 Dec 2022 19:53:33 +0530</lastBuildDate><atom:link href="https://sunchengyu1111.github.io/tags/exemple/index.xml" rel="self" type="application/rss+xml"/><item><title>Rendre les Mathématiques avec Mathjax</title><link>https://sunchengyu1111.github.io/fr/blogs/math/</link><pubDate>Fri, 09 Dec 2022 19:53:33 +0530</pubDate><guid>https://sunchengyu1111.github.io/fr/blogs/math/</guid><description>&lt;h2 id="mathjax"&gt;Mathjax&lt;/h2&gt;
+&lt;p&gt;Les équations mathématiques peuvent être rendues en utilisant la syntaxe &lt;a href="https://www.mathjax.org"&gt;Mathjax&lt;/a&gt; avec le support des symboles AMS.&lt;/p&gt;
+&lt;p&gt;Activez ceci de manière optionnelle page par page en ajoutant &lt;code&gt;mathjax: true&lt;/code&gt; à votre frontmatter.&lt;/p&gt;
+&lt;p&gt;Ensuite, utilisez &lt;code&gt;$$ ... $$&lt;/code&gt; sur une ligne par elle-même pour rendre une équation de bloc:&lt;/p&gt;
+&lt;p&gt;$$ | Pr_{x \leftarrow P_{1}} [A(x) = 1] - Pr_{x \leftarrow P_{2}} [A(x) = 1] | &amp;lt; \text{negligible} $$&lt;/p&gt;
+&lt;p&gt;La version brute est:&lt;/p&gt;</description></item><item><title>Syntaxe Markdown</title><link>https://sunchengyu1111.github.io/fr/blogs/markdown-syntax/</link><pubDate>Sat, 03 Apr 2021 23:29:21 +0530</pubDate><guid>https://sunchengyu1111.github.io/fr/blogs/markdown-syntax/</guid><description>&lt;h2 id="paragraphe"&gt;Paragraphe&lt;/h2&gt;
+&lt;p&gt;Xerum, quo qui aut unt expliquam qui dolut labo. Aque venitatiusda cum, voluptionse latur sitiae dolessi aut parist aut dollo enim qui voluptate ma dolestendit peritin re plis aut quas inctum laceat est volestemque commosa as cus endigna tectur, offic to cor sequas etum rerum idem sintibus eiur? Quianimin porecus evelectur, cum que nis nust voloribus ratem aut omnimi, sitatur? Quiatem. Nam, omnis sum am facea corem alique molestrunt et eos evelece arcillit ut aut eos eos nus, sin conecerem erum fuga. Ri oditatquam, ad quibus unda veliamenimin cusam et facea ipsamus es exerum sitate dolores editium rerore eost, temped molorro ratiae volorro te reribus dolorer sperchicium faceata tiustia prat.&lt;/p&gt;</description></item><item><title>Support des Emoji</title><link>https://sunchengyu1111.github.io/fr/blogs/emoji-support/</link><pubDate>Sat, 03 Apr 2021 22:53:58 +0530</pubDate><guid>https://sunchengyu1111.github.io/fr/blogs/emoji-support/</guid><description>&lt;p&gt;Les emoji peuvent être activés dans un projet Hugo de plusieurs façons. :zap:&lt;/p&gt;
+&lt;h2 id="support-des-emoji"&gt;Support des Emoji&lt;/h2&gt;
+&lt;p&gt;La fonction &lt;a href="https://gohugo.io/functions/emojify/"&gt;emojify&lt;/a&gt; peut être appelée directement dans les modèles ou les &lt;a href="https://gohugo.io/templates/shortcode-templates/#inline-shortcodes"&gt;Shortcodes en ligne&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Pour activer les emoji globalement, définissez &lt;code&gt;enableEmoji&lt;/code&gt; sur &lt;code&gt;true&lt;/code&gt; dans la &lt;a href="https://gohugo.io/getting-started/configuration/"&gt;configuration&lt;/a&gt; de votre site, puis vous pouvez taper les codes abrégés d&amp;rsquo;emoji directement dans les fichiers de contenu; par exemple :&lt;/p&gt;
+&lt;p&gt;La &lt;a href="http://www.emoji-cheat-sheet.com/"&gt;Feuille de triche Emoji&lt;/a&gt; est une référence utile pour les codes abrégés d&amp;rsquo;emoji.&lt;/p&gt;</description></item><item><title>Texte de Remplissage</title><link>https://sunchengyu1111.github.io/fr/blogs/placeholder-text/</link><pubDate>Sat, 03 Apr 2021 22:41:10 +0530</pubDate><guid>https://sunchengyu1111.github.io/fr/blogs/placeholder-text/</guid><description>&lt;p&gt;Lorem est tota propiore conpellat pectoribus de pectora summo.&lt;/p&gt;
+&lt;p&gt;Redit teque digerit hominumque toris verebor lumina non cervice subde tollit usus habet Arctonque, furores quas nec ferunt. Quoque montibus nunc caluere tempus inhospita parcite confusaque translucet patri vestro qui optatis lumine cognoscere flos nubis! Fronde ipsamque patulos Dryopen deorum.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Exierant elisi ambit vivere dedere&lt;/li&gt;
+&lt;li&gt;Duce pollice&lt;/li&gt;
+&lt;li&gt;Eris modo&lt;/li&gt;
+&lt;li&gt;Spargitque ferrea quos palude&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Rursus nulli murmur; hastile inridet ut ab gravi sententia! Nomine potitus silentia flumen, sustinet placuit petis in dilapsa erat sunt. Atria tractus malis.&lt;/p&gt;</description></item><item><title>Contenu Enrichi</title><link>https://sunchengyu1111.github.io/fr/blogs/rich-content/</link><pubDate>Sat, 03 Apr 2021 19:53:33 +0530</pubDate><guid>https://sunchengyu1111.github.io/fr/blogs/rich-content/</guid><description>&lt;p&gt;Hugo est livré avec plusieurs &lt;a href="https://gohugo.io/content-management/shortcodes/#embedded"&gt;Shortcodes Intégrés&lt;/a&gt; pour le contenu enrichi, ainsi qu&amp;rsquo;une &lt;a href="https://gohugo.io/about/privacy/#configuration"&gt;Configuration de Confidentialité&lt;/a&gt; et un ensemble de Shortcodes Simples qui permettent des versions statiques et sans JS de diverses intégrations de médias sociaux.&lt;/p&gt;
+&lt;h2 id="shortcode-simple-x"&gt;Shortcode Simple X&lt;/h2&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;{{&amp;lt; tweet user=&amp;#34;GoHugoIO&amp;#34; id=&amp;#34;1315233626070503424&amp;#34; &amp;gt;}}
+&lt;/code&gt;&lt;/pre&gt;&lt;br&gt;
+&lt;!-- Temporarily removed for build --&gt;
+&lt;br&gt;
+&lt;h2 id="shortcode-simple-vimeo"&gt;Shortcode Simple Vimeo&lt;/h2&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;{{&amp;lt; vimeo 146022717 &amp;gt;}}
+&lt;/code&gt;&lt;/pre&gt;&lt;br&gt;
+
+			&lt;div
+					style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+				&lt;iframe
+					src="https://player.vimeo.com/video/146022717?dnt=0"
+						style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allow="fullscreen"&gt;
+				&lt;/iframe&gt;
+			&lt;/div&gt;
+
+&lt;br&gt;
+&lt;hr&gt;
+&lt;h2 id="shortcode-gist"&gt;Shortcode gist&lt;/h2&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;{{&amp;lt; gist spf13 7896402 &amp;gt;}}
+&lt;/code&gt;&lt;/pre&gt;&lt;br&gt;
+[Voir ce gist sur GitHub](https://gist.github.com/spf13/7896402)
+&lt;br&gt;
+&lt;hr&gt;</description></item></channel></rss>

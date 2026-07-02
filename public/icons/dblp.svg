@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DBLP">
+  <rect width="64" height="64" rx="10" fill="#004f9f"/>
+  <path fill="#fff" d="M13 16h13c6.8 0 11.5 4.1 11.5 10.2 0 3.4-1.5 6.3-4.1 8.1 3.5 1.6 5.6 4.9 5.6 8.9C39 49.8 34 54 26.6 54H13V16zm8 7.2v8.5h4.2c2.6 0 4.2-1.7 4.2-4.3 0-2.5-1.7-4.2-4.4-4.2H21zm0 15.3v8.3h5c3 0 4.8-1.6 4.8-4.2 0-2.7-1.8-4.1-5-4.1H21z"/>
+  <path fill="#ffcc00" d="M44 16h7v38h-7z"/>
+</svg>

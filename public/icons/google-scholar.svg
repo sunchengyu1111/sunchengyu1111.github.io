@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Google Scholar">
+  <circle cx="32" cy="32" r="30" fill="#4285f4"/>
+  <path fill="#fff" d="M32 10 8 25l24 15 24-15L32 10z"/>
+  <path fill="#d2e3fc" d="M18 31v12c0 5 6 9 14 9s14-4 14-9V31L32 40 18 31z"/>
+  <path fill="#174ea6" d="M32 10 8 25l24 15 24-15L32 10zm0 6.4L44.8 25 32 33.6 19.2 25 32 16.4z"/>
+</svg>

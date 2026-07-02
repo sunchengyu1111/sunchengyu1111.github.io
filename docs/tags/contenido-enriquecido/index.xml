@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Contenido Enriquecido on Chengyu Sun</title><link>https://sunchengyu1111.github.io/tags/contenido-enriquecido/</link><description>Recent content in Contenido Enriquecido on Chengyu Sun</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sat, 03 Apr 2021 19:53:33 +0530</lastBuildDate><atom:link href="https://sunchengyu1111.github.io/tags/contenido-enriquecido/index.xml" rel="self" type="application/rss+xml"/><item><title>Contenido Enriquecido</title><link>https://sunchengyu1111.github.io/es/blogs/rich-content/</link><pubDate>Sat, 03 Apr 2021 19:53:33 +0530</pubDate><guid>https://sunchengyu1111.github.io/es/blogs/rich-content/</guid><description>&lt;p&gt;Hugo viene con varios &lt;a href="https://gohugo.io/content-management/shortcodes/#embedded"&gt;Shortcodes Integrados&lt;/a&gt; para contenido enriquecido, junto con una &lt;a href="https://gohugo.io/about/privacy/#configuration"&gt;Configuración de Privacidad&lt;/a&gt; y un conjunto de Shortcodes Simples que habilitan versiones estáticas y sin JS de varias incrustaciones de redes sociales.&lt;/p&gt;
+&lt;h2 id="shortcode-simple-de-x"&gt;Shortcode Simple de X&lt;/h2&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;{{&amp;lt; tweet user=&amp;#34;GoHugoIO&amp;#34; id=&amp;#34;1315233626070503424&amp;#34; &amp;gt;}}
+&lt;/code&gt;&lt;/pre&gt;&lt;br&gt;
+&lt;!-- Temporarily removed for build --&gt;
+&lt;br&gt;
+&lt;h2 id="shortcode-simple-de-vimeo"&gt;Shortcode Simple de Vimeo&lt;/h2&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;{{&amp;lt; vimeo 146022717 &amp;gt;}}
+&lt;/code&gt;&lt;/pre&gt;&lt;br&gt;
+
+			&lt;div
+					style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+				&lt;iframe
+					src="https://player.vimeo.com/video/146022717?dnt=0"
+						style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allow="fullscreen"&gt;
+				&lt;/iframe&gt;
+			&lt;/div&gt;
+
+&lt;br&gt;
+&lt;hr&gt;
+&lt;h2 id="shortcode-gist"&gt;Shortcode gist&lt;/h2&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;{{&amp;lt; gist spf13 7896402 &amp;gt;}}
+&lt;/code&gt;&lt;/pre&gt;&lt;br&gt;
+[Ver este gist en GitHub](https://gist.github.com/spf13/7896402)
+&lt;br&gt;
+&lt;hr&gt;</description></item></channel></rss>

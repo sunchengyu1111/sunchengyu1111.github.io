@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Muestra on Chengyu Sun</title><link>https://sunchengyu1111.github.io/tags/muestra/</link><description>Recent content in Muestra on Chengyu Sun</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sat, 03 Apr 2021 23:29:21 +0530</lastBuildDate><atom:link href="https://sunchengyu1111.github.io/tags/muestra/index.xml" rel="self" type="application/rss+xml"/><item><title>Sintaxis de Markdown</title><link>https://sunchengyu1111.github.io/es/blogs/markdown-syntax/</link><pubDate>Sat, 03 Apr 2021 23:29:21 +0530</pubDate><guid>https://sunchengyu1111.github.io/es/blogs/markdown-syntax/</guid><description>&lt;h2 id="párrafo"&gt;Párrafo&lt;/h2&gt;
+&lt;p&gt;Xerum, quo qui aut unt expliquam qui dolut labo. Aque venitatiusda cum, voluptionse latur sitiae dolessi aut parist aut dollo enim qui voluptate ma dolestendit peritin re plis aut quas inctum laceat est volestemque commosa as cus endigna tectur, offic to cor sequas etum rerum idem sintibus eiur? Quianimin porecus evelectur, cum que nis nust voloribus ratem aut omnimi, sitatur? Quiatem. Nam, omnis sum am facea corem alique molestrunt et eos evelece arcillit ut aut eos eos nus, sin conecerem erum fuga. Ri oditatquam, ad quibus unda veliamenimin cusam et facea ipsamus es exerum sitate dolores editium rerore eost, temped molorro ratiae volorro te reribus dolorer sperchicium faceata tiustia prat.&lt;/p&gt;</description></item><item><title>Soporte de Emoji</title><link>https://sunchengyu1111.github.io/es/blogs/emoji-support/</link><pubDate>Sat, 03 Apr 2021 22:53:58 +0530</pubDate><guid>https://sunchengyu1111.github.io/es/blogs/emoji-support/</guid><description>&lt;p&gt;Los emoji se pueden habilitar en un proyecto Hugo de varias maneras. :zap:&lt;/p&gt;
+&lt;h2 id="soporte-de-emoji"&gt;Soporte de Emoji&lt;/h2&gt;
+&lt;p&gt;La función &lt;a href="https://gohugo.io/functions/emojify/"&gt;emojify&lt;/a&gt; se puede llamar directamente en las plantillas o &lt;a href="https://gohugo.io/templates/shortcode-templates/#inline-shortcodes"&gt;Shortcodes en línea&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Para habilitar emoji globalmente, establece &lt;code&gt;enableEmoji&lt;/code&gt; en &lt;code&gt;true&lt;/code&gt; en la &lt;a href="https://gohugo.io/getting-started/configuration/"&gt;configuración&lt;/a&gt; de tu sitio y luego puedes escribir códigos abreviados de emoji directamente en los archivos de contenido; por ejemplo:&lt;/p&gt;
+&lt;p&gt;La &lt;a href="http://www.emoji-cheat-sheet.com/"&gt;Hoja de trucos de Emoji&lt;/a&gt; es una referencia útil para los códigos abreviados de emoji.&lt;/p&gt;</description></item><item><title>Texto de Relleno</title><link>https://sunchengyu1111.github.io/es/blogs/placeholder-text/</link><pubDate>Sat, 03 Apr 2021 22:41:10 +0530</pubDate><guid>https://sunchengyu1111.github.io/es/blogs/placeholder-text/</guid><description>&lt;p&gt;Lorem est tota propiore conpellat pectoribus de pectora summo.&lt;/p&gt;
+&lt;p&gt;Redit teque digerit hominumque toris verebor lumina non cervice subde tollit usus habet Arctonque, furores quas nec ferunt. Quoque montibus nunc caluere tempus inhospita parcite confusaque translucet patri vestro qui optatis lumine cognoscere flos nubis! Fronde ipsamque patulos Dryopen deorum.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Exierant elisi ambit vivere dedere&lt;/li&gt;
+&lt;li&gt;Duce pollice&lt;/li&gt;
+&lt;li&gt;Eris modo&lt;/li&gt;
+&lt;li&gt;Spargitque ferrea quos palude&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Rursus nulli murmur; hastile inridet ut ab gravi sententia! Nomine potitus silentia flumen, sustinet placuit petis in dilapsa erat sunt. Atria tractus malis.&lt;/p&gt;</description></item><item><title>Contenido Enriquecido</title><link>https://sunchengyu1111.github.io/es/blogs/rich-content/</link><pubDate>Sat, 03 Apr 2021 19:53:33 +0530</pubDate><guid>https://sunchengyu1111.github.io/es/blogs/rich-content/</guid><description>&lt;p&gt;Hugo viene con varios &lt;a href="https://gohugo.io/content-management/shortcodes/#embedded"&gt;Shortcodes Integrados&lt;/a&gt; para contenido enriquecido, junto con una &lt;a href="https://gohugo.io/about/privacy/#configuration"&gt;Configuración de Privacidad&lt;/a&gt; y un conjunto de Shortcodes Simples que habilitan versiones estáticas y sin JS de varias incrustaciones de redes sociales.&lt;/p&gt;
+&lt;h2 id="shortcode-simple-de-x"&gt;Shortcode Simple de X&lt;/h2&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;{{&amp;lt; tweet user=&amp;#34;GoHugoIO&amp;#34; id=&amp;#34;1315233626070503424&amp;#34; &amp;gt;}}
+&lt;/code&gt;&lt;/pre&gt;&lt;br&gt;
+&lt;!-- Temporarily removed for build --&gt;
+&lt;br&gt;
+&lt;h2 id="shortcode-simple-de-vimeo"&gt;Shortcode Simple de Vimeo&lt;/h2&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;{{&amp;lt; vimeo 146022717 &amp;gt;}}
+&lt;/code&gt;&lt;/pre&gt;&lt;br&gt;
+
+			&lt;div
+					style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+				&lt;iframe
+					src="https://player.vimeo.com/video/146022717?dnt=0"
+						style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allow="fullscreen"&gt;
+				&lt;/iframe&gt;
+			&lt;/div&gt;
+
+&lt;br&gt;
+&lt;hr&gt;
+&lt;h2 id="shortcode-gist"&gt;Shortcode gist&lt;/h2&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;{{&amp;lt; gist spf13 7896402 &amp;gt;}}
+&lt;/code&gt;&lt;/pre&gt;&lt;br&gt;
+[Ver este gist en GitHub](https://gist.github.com/spf13/7896402)
+&lt;br&gt;
+&lt;hr&gt;</description></item></channel></rss>
