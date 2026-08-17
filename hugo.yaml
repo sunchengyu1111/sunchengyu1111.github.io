@@ -156,7 +156,7 @@ params:
         - icon: /icons/google-scholar.svg
           url: "https://scholar.google.com/citations?user=P8ni-FYAAAAJ"
         - icon: /icons/dblp.svg
-          url: "https://sunchengyu1111.github.io"
+          url: "https://dblp.org/pid/75/956-1.html"
 
   # About
   about:
