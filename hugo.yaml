@@ -169,6 +169,8 @@ params:
       My current research interests lie in efficient inference for large language models. In particular, I focus on algorithm-system co-design that combines kernel/operator optimization with sparsity- and quantization-based algorithms.
       
       I am honored to have received the First-Class University Scholarship in 2018, 2021, 2022, and 2023, the National Scholarship in 2023, and the PPoPP 2026 ACM SIGHPC Travel Grant.
+
+      I am deeply honored to have been named a [Best Paper Finalist](https://sc26.supercomputing.org/2026/08/announcing-best-paper-and-best-student-paper-finalists/) at SC 2026.
     # skills:
     #   enable: true
     #   title: "Here are a few technologies I've been working with recently:"
@@ -335,7 +337,7 @@ params:
         image: /images/projects/proj1.png
         featured:
           name: Paper
-          link: https://sunchengyu1111.github.io
+          link: https://doi.ieeecomputersociety.org/10.1109/SC51908.2026.00017
         badges:
           - "CCF A"
           - "Conference"
